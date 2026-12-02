@@ -1,7 +1,7 @@
 {
     "version": 1,
-    "progress": 0.3033,
-    "done": 6,
+    "progress": 0.37,
+    "done": 7,
     "total": 20,
     "phases": [
         {
@@ -100,7 +100,7 @@
         {
             "id": 4,
             "name": "Modelo útil",
-            "progress": 0.6667,
+            "progress": 1,
             "milestones": [
                 {
                     "id": "f4_dataset",
@@ -117,8 +117,8 @@
                 {
                     "id": "f4_panel",
                     "name": "Conectado al panel",
-                    "done": false,
-                    "date": null
+                    "done": true,
+                    "date": "2026-12-01"
                 }
             ]
         },
@@ -195,6 +195,11 @@
             "date": "2026-12-01",
             "milestone": "f4_clasificador",
             "progress": 0.3033
+        },
+        {
+            "date": "2026-12-01",
+            "milestone": "f4_panel",
+            "progress": 0.37
         }
     ],
     "metrics": {
