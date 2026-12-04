@@ -204,5 +204,80 @@
     ],
     "metrics": {
         "mnist_precision": []
+    },
+    "roadmap": {
+        "progress": 0.2727,
+        "steps": [
+            {
+                "id": "inventario",
+                "name": "Inventario",
+                "state": "done",
+                "date": "2026-12-03"
+            },
+            {
+                "id": "examen",
+                "name": "Examen",
+                "state": "done",
+                "date": "2026-12-03"
+            },
+            {
+                "id": "modelo_base",
+                "name": "Modelo base 30B",
+                "state": "done",
+                "date": "2026-12-03"
+            },
+            {
+                "id": "memoria",
+                "name": "Memoria",
+                "state": "now",
+                "date": null
+            },
+            {
+                "id": "una_puerta",
+                "name": "Una puerta",
+                "state": "todo",
+                "date": null
+            },
+            {
+                "id": "fotos",
+                "name": "Fotos",
+                "state": "todo",
+                "date": null
+            },
+            {
+                "id": "documentos",
+                "name": "Documentos",
+                "state": "todo",
+                "date": null
+            },
+            {
+                "id": "herramientas",
+                "name": "Herramientas",
+                "state": "todo",
+                "date": null
+            },
+            {
+                "id": "pronunciacion",
+                "name": "Pronunciación",
+                "state": "todo",
+                "date": null
+            },
+            {
+                "id": "lora",
+                "name": "LoRA",
+                "state": "todo",
+                "date": null
+            },
+            {
+                "id": "negocio",
+                "name": "Negocio",
+                "state": "todo",
+                "date": null
+            }
+        ]
+    },
+    "exam": {
+        "general": 80.1,
+        "date": "2026-12-03"
     }
 }
