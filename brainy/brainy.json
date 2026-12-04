@@ -206,7 +206,7 @@
         "mnist_precision": []
     },
     "roadmap": {
-        "progress": 0.2727,
+        "progress": 0.3636,
         "steps": [
             {
                 "id": "inventario",
@@ -229,13 +229,13 @@
             {
                 "id": "memoria",
                 "name": "Memoria",
-                "state": "now",
-                "date": null
+                "state": "done",
+                "date": "2026-12-03"
             },
             {
                 "id": "una_puerta",
                 "name": "Una puerta",
-                "state": "todo",
+                "state": "now",
                 "date": null
             },
             {
@@ -277,7 +277,7 @@
         ]
     },
     "exam": {
-        "general": 80.1,
+        "general": 87.7,
         "date": "2026-12-03"
     }
 }
