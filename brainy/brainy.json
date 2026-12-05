@@ -206,7 +206,7 @@
         "mnist_precision": []
     },
     "roadmap": {
-        "progress": 0.3636,
+        "progress": 0.4545,
         "steps": [
             {
                 "id": "inventario",
@@ -235,8 +235,8 @@
             {
                 "id": "una_puerta",
                 "name": "Una puerta",
-                "state": "now",
-                "date": null
+                "state": "done",
+                "date": "2026-12-05"
             },
             {
                 "id": "fotos",
