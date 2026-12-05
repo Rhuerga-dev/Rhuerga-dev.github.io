@@ -206,7 +206,7 @@
         "mnist_precision": []
     },
     "roadmap": {
-        "progress": 0.4545,
+        "progress": 0.5455,
         "steps": [
             {
                 "id": "inventario",
@@ -241,8 +241,8 @@
             {
                 "id": "fotos",
                 "name": "Fotos",
-                "state": "todo",
-                "date": null
+                "state": "done",
+                "date": "2026-12-05"
             },
             {
                 "id": "documentos",
