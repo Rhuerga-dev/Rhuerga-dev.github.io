@@ -1,7 +1,7 @@
 {
     "version": 1,
-    "progress": 0.37,
-    "done": 7,
+    "progress": 0.41,
+    "done": 8,
     "total": 20,
     "phases": [
         {
@@ -125,7 +125,7 @@
         {
             "id": 5,
             "name": "Cerebro completo",
-            "progress": 0.6,
+            "progress": 0.8,
             "milestones": [
                 {
                     "id": "f5_memoria",
@@ -154,8 +154,8 @@
                 {
                     "id": "f5_mcp",
                     "name": "API + servidor MCP",
-                    "done": false,
-                    "date": null
+                    "done": true,
+                    "date": "2026-12-10"
                 }
             ]
         }
@@ -200,6 +200,11 @@
             "date": "2026-12-01",
             "milestone": "f4_panel",
             "progress": 0.37
+        },
+        {
+            "date": "2026-12-10",
+            "milestone": "f5_mcp",
+            "progress": 0.41
         }
     ],
     "metrics": {
